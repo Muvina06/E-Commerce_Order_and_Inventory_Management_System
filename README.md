@@ -63,27 +63,6 @@ Advanced SQL
 - Indexing and EXPLAIN
 - CASE and COALESCE
 
-Project Structure
-
-E-Commerce-Order-Inventory-Management/
-│
-├── README.md
-├── database/
-│   ├── ecommerce_schema.sql
-│   └── sample_data.sql
-├── diagrams/
-│   └── ER_Diagram.png
-└── screenshots/
-    ├── Database_Created.png
-    ├── Tables_Created.png
-    ├── Product_Category_Join.png
-    ├── Customer_Order_Details.png
-    ├── Inventory_Management.png
-    ├── Stored_Procedure.png
-    ├── Triggers.png
-    └── Sales_Reports.png
-
-
 How to Run the Project
 
 1. Install MySQL Server and MySQL Workbench.
