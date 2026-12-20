@@ -1,0 +1,6 @@
+order_id,customer_name,total_amount,order_status,payment_method,payment_amount,payment_status
+1,"Arun Kumar",48597.00,Pending,UPI,48597.00,Completed
+2,Priya,27000.00,Pending,"Credit Card",27000.00,Completed
+3,Rahul,3197.00,Pending,"Debit Card",3197.00,Completed
+4,Divya,5900.00,Pending,"Cash on Delivery",5900.00,Pending
+5,Karthik,1750.00,Pending,"Net Banking",1750.00,Completed

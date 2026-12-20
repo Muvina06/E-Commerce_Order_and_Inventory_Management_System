@@ -1,0 +1,23 @@
+product_id,product_name,stock_quantity,return_id,return_quantity,return_status,tracking_number,shipment_status
+1,Laptop,43,NULL,NULL,NULL,TRK1001,Delivered
+1,Laptop,43,NULL,NULL,NULL,TRK1001,Delivered
+1,Laptop,43,NULL,NULL,NULL,NULL,NULL
+2,Smartphone,75,NULL,NULL,NULL,TRK1002,Shipped
+3,Headphones,100,NULL,NULL,NULL,TRK1001,Delivered
+4,"Smart Watch",60,NULL,NULL,NULL,NULL,NULL
+5,"Bluetooth Speaker",40,2,1,Approved,TRK1002,Shipped
+6,T-Shirt,121,3,1,Approved,TRK1003,Processing
+7,Jeans,80,NULL,NULL,NULL,NULL,NULL
+8,Shoes,65,NULL,NULL,NULL,TRK1003,Processing
+9,Saree,35,NULL,NULL,NULL,NULL,NULL
+10,Jacket,45,NULL,NULL,NULL,NULL,NULL
+11,"Mixer Grinder",30,NULL,NULL,NULL,TRK1004,Processing
+12,"Electric Kettle",55,NULL,NULL,NULL,TRK1004,Processing
+13,"Microwave Oven",20,NULL,NULL,NULL,NULL,NULL
+14,"Rice Cooker",40,NULL,NULL,NULL,NULL,NULL
+15,"Vacuum Cleaner",25,NULL,NULL,NULL,NULL,NULL
+16,"SQL Programming Book",100,NULL,NULL,NULL,TRK1005,Delivered
+17,"Python Guide",90,NULL,NULL,NULL,TRK1005,Delivered
+18,"Database Systems",70,NULL,NULL,NULL,NULL,NULL
+19,"USB Cable",150,1,1,Approved,TRK1001,Delivered
+20,"Wireless Mouse",110,NULL,NULL,NULL,NULL,NULL

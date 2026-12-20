@@ -1,0 +1,21 @@
+product_id,product_name,category_name,price
+19,"USB Cable",Accessories,249.00
+20,"Wireless Mouse",Accessories,499.00
+16,"SQL Programming Book",Books,650.00
+17,"Python Guide",Books,550.00
+18,"Database Systems",Books,800.00
+1,Laptop,Electronics,45000.00
+2,Smartphone,Electronics,25000.00
+3,Headphones,Electronics,1500.00
+4,"Smart Watch",Electronics,3000.00
+5,"Bluetooth Speaker",Electronics,2000.00
+6,T-Shirt,Fashion,599.00
+7,Jeans,Fashion,1299.00
+8,Shoes,Fashion,1999.00
+9,Saree,Fashion,2499.00
+10,Jacket,Fashion,1799.00
+11,"Mixer Grinder","Home Appliances",3500.00
+12,"Electric Kettle","Home Appliances",1200.00
+13,"Microwave Oven","Home Appliances",12000.00
+14,"Rice Cooker","Home Appliances",2500.00
+15,"Vacuum Cleaner","Home Appliances",6500.00
