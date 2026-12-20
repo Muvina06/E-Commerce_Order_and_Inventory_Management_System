@@ -71,10 +71,8 @@ E-Commerce-Order-Inventory-Management/
 ├── database/
 │   ├── ecommerce_schema.sql
 │   └── sample_data.sql
-│
 ├── diagrams/
 │   └── ER_Diagram.png
-│
 └── screenshots/
     ├── Database_Created.png
     ├── Tables_Created.png
